@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Ameer Al-Khoury is a Quality Assurance Engineer in Amman, Jordan, experienced in manual testing, API testing and test automation for web, Android and iOS applications.">
 <title>Ameer Al-Khoury – Quality Assurance Engineer</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ameer Al-Khoury, Quality Assurance Engineer">
+<meta property="og:description" content="Manual testing, API testing and test automation for web, Android and iOS applications.">
+<meta property="og:url" content="https://ameerkhoury.github.io/Portfolio/">
+<meta property="og:image" content="https://ameerkhoury.github.io/Portfolio/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6'/%3E%3Cpath d='M8 17l5.500 5.500L24 10' fill='none' stroke='%237cc4ff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap">
 <style>
@@ -61,8 +68,10 @@ h2.title{font:700 clamp(1.8rem,4vw,2.5rem)/1.1 var(--display);letter-spacing:-.0
 .edu strong{font:700 1.3rem var(--display);color:var(--text)}
 .contact{padding-bottom:5rem}
 .contact .big{font:800 clamp(1.2rem,6vw,3.2rem)/1.1 var(--display);letter-spacing:-.02em;overflow-wrap:anywhere;text-decoration:none}
-.contact .big:hover{color:var(--accent)}
-.links{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1.6rem;color:var(--muted)}
+.contact .big{margin:0 0 1.6rem}
+button.btn{font:500 1em/1.65 var(--body);cursor:pointer}
+.note{min-height:1.65em;margin:.6rem 0 0;color:var(--ok)}
+.links{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1rem;color:var(--muted)}
 footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
 @media (max-width:800px){.hero{grid-template-columns:1fr;padding-top:2rem;gap:2.5rem}.job{grid-template-columns:1fr;gap:.4rem}.nav nav{gap:1rem}}
 @media (max-width:480px){header.nav{flex-direction:column;align-items:flex-start;gap:.6rem}.facts{grid-template-columns:1fr}}
@@ -80,8 +89,8 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem;border-top:1px
   <div>
     <h1>Software that works the way it should.</h1>
     <p class="role">Ameer Al-Khoury, Quality Assurance Engineer</p>
-    <p class="lead">I test web, Android and iOS applications: manual testing, API testing, and test automation with Postman, Swagger, SuperTest, Playwright, TypeScript and GitHub Actions. I focus on reliable test coverage and tracking defects to verified fixes. Based in Amman, Jordan.</p>
-    <div class="btns"><a class="btn main" href="mailto:ameermkhoury@gmail.com">Email me</a><a class="btn" href="#projects">See my work</a><a class="btn" href="Ameer-Al-Khoury-CV.pdf" download>Download CV</a></div>
+    <p class="lead">I test web, Android and iOS apps, by hand and with automated tests. I spent the past year at QuiqFlow, testing its operations platform and following bugs until they were fixed. I live in Amman, Jordan.</p>
+    <div class="btns"><a class="btn main" href="#contact">Email me</a><a class="btn" href="#projects">See my work</a><a class="btn" href="Ameer-Al-Khoury-CV.pdf" download>Download CV</a></div>
   </div>
 </div>
 
@@ -89,7 +98,7 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem;border-top:1px
   <h2 class="title">Projects</h2>
   <article class="proj">
     <h3>Sauce Demo End-to-End Test Suite</h3>
-    <p>A cross-browser end-to-end test suite for the Sauce Demo web store, covering login, session handling, product catalog, cart, checkout with PDF receipt validation, navigation, dynamic loading, iframes, and shadow DOM across Chromium, Firefox, WebKit, and mobile viewports.</p>
+    <p>I wrote this suite for Sauce Demo, a practice shop for testers. It goes from login to the PDF receipt in Chromium, Firefox and WebKit, and repeats the key tests on a phone-sized screen.</p>
     <ul class="facts">
       <li><strong>105</strong>documented test cases</li>
       <li><strong>14</strong>bugs reported in the shop itself</li>
@@ -103,9 +112,9 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem;border-top:1px
     </ul>
     <h4>How it is built</h4>
     <ul class="how">
-      <li>Page Object Model, reusable fixtures, isolated browser contexts, scoped locators, and retry-based assertions without fixed waits to prevent flaky runs.</li>
-      <li>GitHub Actions CI for formatting, TypeScript checks, ESLint linting, and HTML report artifacts.</li>
-      <li>Suite reliability verified against 46 fault-injection cases.</li>
+      <li>Page Object Model with shared fixtures, and no fixed waits, so the tests don’t fail at random.</li>
+      <li>GitHub Actions checks formatting, linting and types, then runs the suite on every push.</li>
+      <li>I ran the tests against a copy of the shop broken in 46 different ways, to make sure they catch real problems.</li>
     </ul>
     <ul class="tags"><li>Playwright</li><li>TypeScript</li><li>GitHub Actions</li></ul>
     <div class="btns"><a class="btn main" href="https://github.com/AmeerKhoury/saucedemo-playwright-tests">View the code</a><a class="btn" href="https://github.com/AmeerKhoury/saucedemo-playwright-tests/blob/main/BUGS.md">Bug reports</a><a class="btn" href="https://github.com/AmeerKhoury/saucedemo-playwright-tests/blob/main/docs/test-plan.md">Test plan</a></div>
@@ -120,10 +129,10 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem;border-top:1px
       <h3>Quality Assurance Engineer</h3>
       <p class="org">QuiqFlow Company</p>
       <ul>
-        <li>Designed and executed manual test cases, test scenarios, test plans, and regression suites across web, Android, and iOS applications for an enterprise operations platform.</li>
-        <li>Automated login, authentication, and authorization API tests using SuperTest and validated REST endpoints with Postman.</li>
-        <li>Identified, reported, and tracked functional, UI, authentication, error-handling, and business-requirement defects to verified fixes with developers in Jira.</li>
-        <li>Collaborated with cross-functional developers in Agile/Scrum teams to maintain software quality across the release lifecycle.</li>
+        <li>Wrote and ran manual test cases, test scenarios, test plans and regression suites on web, Android and iOS.</li>
+        <li>Automated the API tests for login, authentication and authorization in SuperTest, and checked REST endpoints in Postman.</li>
+        <li>Reported defects in features, UI, authentication, error handling and business rules, and followed them in Jira with the developers until the fixes were verified.</li>
+        <li>Worked in an Agile/Scrum team with developers from different areas, through the whole release cycle.</li>
       </ul>
     </div>
   </article>
@@ -148,14 +157,23 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem;border-top:1px
 </section>
 
 <section id="contact" class="contact">
-  <h2 class="title">Let’s work together</h2>
-  <p class="lead">I’m open to QA roles and freelance testing projects.</p>
-  <a class="big" href="mailto:ameermkhoury@gmail.com">ameermkhoury@gmail.com</a>
+  <h2 class="title">Contact</h2>
+  <p class="lead">I’m looking for a QA job, and I take freelance testing work too.</p>
+  <p class="big" id="email">ameermkhoury@gmail.com</p>
+  <div class="btns"><button class="btn main" type="button" id="copy">Copy address</button><a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ameermkhoury@gmail.com" target="_blank" rel="noopener">Write in Gmail</a></div>
+  <p class="note" id="copied" role="status"></p>
   <div class="links"><a href="https://www.linkedin.com/in/ameerkhoury/">LinkedIn</a><a href="https://github.com/AmeerKhoury">GitHub</a><a href="tel:+962777345550">+962 777 345 550</a><span>Amman, Jordan</span></div>
 </section>
 </main>
 
 <footer>© Ameer Al-Khoury</footer>
 </div>
+<script>
+document.getElementById('copy').addEventListener('click',async()=>{
+  const email=document.getElementById('email'),note=document.getElementById('copied');
+  try{await navigator.clipboard.writeText(email.textContent);note.textContent='Address copied.'}
+  catch{getSelection().selectAllChildren(email);note.textContent='Address selected. Press Ctrl+C or Cmd+C to copy it.'}
+});
+</script>
 </body>
 </html>
