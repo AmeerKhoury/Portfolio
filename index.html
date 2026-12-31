@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Ameer Al-Khoury is a Quality Assurance Engineer in Amman, Jordan, testing web and mobile apps, validating APIs and automating checks with Playwright, Cypress and SuperTest.">
+<meta name="description" content="Ameer Al-Khoury is a Quality Assurance Engineer in Amman, Jordan, experienced in manual testing, API testing and test automation for web, Android and iOS applications.">
 <title>Ameer Al-Khoury – Quality Assurance Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap">
@@ -50,10 +50,12 @@ h2.title{font:700 clamp(1.8rem,4vw,2.5rem)/1.1 var(--display);letter-spacing:-.0
 .bugs{list-style:none;margin:0 0 2rem;padding:0}
 .bugs li{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-top:1px solid var(--line)}
 .bugs span{color:var(--muted);white-space:nowrap;font-size:.95rem}
+.how{margin:.6rem 0 2rem;padding-left:1.1rem;color:#cfcfc9}
+.how li{margin-bottom:.45rem}
 .proj .tags{margin-bottom:2rem}
 .tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;list-style:none}
 .tags li{border:1px solid var(--line);border-radius:2rem;padding:.25rem .85rem;font-size:.9rem;color:#d6d6d0}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem 2.5rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:2rem 2.5rem}
 .skills h3{font:700 1.1rem var(--display);margin:0 0 .8rem}
 .edu p{margin:.2rem 0;color:var(--muted)}
 .edu strong{font:700 1.3rem var(--display);color:var(--text)}
@@ -78,7 +80,7 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem;border-top:1px
   <div>
     <h1>Software that works the way it should.</h1>
     <p class="role">Ameer Al-Khoury, Quality Assurance Engineer</p>
-    <p class="lead">I test web and mobile apps, validate APIs, and automate checks so teams ship with confidence. I wrote 1000+ test cases and found 300+ bugs, 50+ of them critical. Based in Amman, Jordan.</p>
+    <p class="lead">I test web, Android and iOS applications: manual testing, API testing, and test automation with Postman, Swagger, SuperTest, Playwright, TypeScript and GitHub Actions. I focus on reliable test coverage and tracking defects to verified fixes. Based in Amman, Jordan.</p>
     <div class="btns"><a class="btn main" href="mailto:ameermkhoury@gmail.com">Email me</a><a class="btn" href="#projects">See my work</a><a class="btn" href="Ameer-Al-Khoury-CV.pdf" download>Download CV</a></div>
   </div>
 </div>
@@ -86,8 +88,8 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem;border-top:1px
 <section id="projects">
   <h2 class="title">Projects</h2>
   <article class="proj">
-    <h3>End-to-end tests for an online shop</h3>
-    <p>A Playwright and TypeScript test suite for the demo shop saucedemo.com, from login to the PDF receipt. GitHub Actions is set up to run it on every push in Chromium, Firefox and WebKit.</p>
+    <h3>Sauce Demo End-to-End Test Suite</h3>
+    <p>A cross-browser end-to-end test suite for the Sauce Demo web store, covering login, session handling, product catalog, cart, checkout with PDF receipt validation, navigation, dynamic loading, iframes, and shadow DOM across Chromium, Firefox, WebKit, and mobile viewports.</p>
     <ul class="facts">
       <li><strong>105</strong>documented test cases</li>
       <li><strong>14</strong>bugs reported in the shop itself</li>
@@ -99,7 +101,13 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem;border-top:1px
       <li>A customer sees the previous customer’s cart<span>High</span></li>
       <li>Checkout accepts a name of only spaces<span>Medium</span></li>
     </ul>
-    <ul class="tags"><li>Playwright</li><li>TypeScript</li><li>GitHub Actions</li><li>Page objects</li></ul>
+    <h4>How it is built</h4>
+    <ul class="how">
+      <li>Page Object Model, reusable fixtures, isolated browser contexts, scoped locators, and retry-based assertions without fixed waits to prevent flaky runs.</li>
+      <li>GitHub Actions CI for formatting, TypeScript checks, ESLint linting, and HTML report artifacts.</li>
+      <li>Suite reliability verified against 46 fault-injection cases.</li>
+    </ul>
+    <ul class="tags"><li>Playwright</li><li>TypeScript</li><li>GitHub Actions</li></ul>
     <div class="btns"><a class="btn main" href="https://github.com/AmeerKhoury/saucedemo-playwright-tests">View the code</a><a class="btn" href="https://github.com/AmeerKhoury/saucedemo-playwright-tests/blob/main/BUGS.md">Bug reports</a><a class="btn" href="https://github.com/AmeerKhoury/saucedemo-playwright-tests/blob/main/docs/test-plan.md">Test plan</a></div>
   </article>
 </section>
@@ -107,17 +115,15 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem;border-top:1px
 <section id="experience">
   <h2 class="title">Experience</h2>
   <article class="job">
-    <div class="when">Sept 2025 – Sept 2026</div>
+    <div class="when">Sep 2025 – Sep 2026</div>
     <div>
       <h3>Quality Assurance Engineer</h3>
       <p class="org">QuiqFlow Company</p>
-      <p style="color:var(--muted);margin:0 0 1rem">A platform that helps front-line teams work more effectively, boosts operational productivity, and reduces asset downtime.</p>
       <ul>
-        <li>Wrote and executed 1000+ test cases, test scenarios, test plans and regression suites for web and mobile apps.</li>
-        <li>Found and reported 300+ defects, including 50+ critical ones, and tracked them to verified fixes in Jira with developers.</li>
-        <li>Tested APIs in Postman and automated API validation with SuperTest.</li>
-        <li>Validated functionality, UI behavior, authentication, error handling and business requirements.</li>
-        <li>Took part in Agile and Scrum ceremonies to improve quality across the development lifecycle.</li>
+        <li>Designed and executed manual test cases, test scenarios, test plans, and regression suites across web, Android, and iOS applications for an enterprise operations platform.</li>
+        <li>Automated login, authentication, and authorization API tests using SuperTest and validated REST endpoints with Postman.</li>
+        <li>Identified, reported, and tracked functional, UI, authentication, error-handling, and business-requirement defects to verified fixes with developers in Jira.</li>
+        <li>Collaborated with cross-functional developers in Agile/Scrum teams to maintain software quality across the release lifecycle.</li>
       </ul>
     </div>
   </article>
@@ -126,9 +132,10 @@ footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem;border-top:1px
 <section id="skills">
   <h2 class="title">Skills</h2>
   <div class="skills">
-    <div><h3>Testing</h3><ul class="tags"><li>Manual testing</li><li>API testing</li><li>Web testing</li><li>Mobile testing</li><li>Regression testing</li><li>Smoke testing</li><li>Test case design</li><li>Test plans</li><li>Bug reporting</li></ul></div>
-    <div><h3>Automation and tools</h3><ul class="tags"><li>Playwright</li><li>Cypress</li><li>SuperTest</li><li>Postman</li><li>Swagger</li><li>GitHub Actions</li><li>Jira</li><li>Git and GitHub</li><li>Android Studio</li></ul></div>
-    <div><h3>Development</h3><ul class="tags"><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Java</li><li>C++</li><li>Flutter (Dart)</li></ul></div>
+    <div><h3>QA &amp; Testing</h3><ul class="tags"><li>Manual Testing</li><li>Automation Testing</li><li>Functional Testing</li><li>API Testing</li><li>Web Testing</li><li>Mobile Testing (Android &amp; iOS)</li><li>UI Testing</li><li>Regression Testing</li><li>Smoke Testing</li><li>Test Case Design</li><li>Test Plan Creation</li><li>Bug Reporting</li></ul></div>
+    <div><h3>Testing &amp; QA Tools</h3><ul class="tags"><li>Playwright</li><li>SuperTest</li><li>Postman</li><li>Swagger</li><li>Jira</li><li>GitHub Actions</li><li>ESLint</li></ul></div>
+    <div><h3>Programming &amp; Dev Tools</h3><ul class="tags"><li>TypeScript</li><li>JavaScript</li><li>Java</li><li>C++</li><li>Dart (Flutter)</li><li>HTML</li><li>CSS</li><li>Docker</li><li>Git</li><li>GitHub</li><li>VS Code</li><li>Visual Studio</li><li>Android Studio</li><li>Slack</li></ul></div>
+    <div><h3>Methodologies</h3><ul class="tags"><li>Agile</li><li>Scrum</li><li>Object-Oriented Programming (OOP)</li><li>Software Design Principles</li><li>Page Object Model (POM)</li></ul></div>
   </div>
 </section>
 
