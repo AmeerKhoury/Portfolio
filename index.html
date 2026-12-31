@@ -2,160 +2,143 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Ameer Al-Khoury is a Quality Assurance Engineer in Amman, Jordan, experienced in manual testing, API testing and test automation for web, Android and iOS applications.">
-<title>Ameer Al-Khoury – Quality Assurance Engineer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ameer Al-Khoury, QA engineer in Amman</title>
+<meta name="description" content="Ameer Al-Khoury is a QA engineer in Amman, Jordan. Manual testing, API testing and test automation for web, Android and iOS apps.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ameer Al-Khoury, QA engineer in Amman">
+<meta property="og:description" content="Manual testing, API testing and test automation for web, Android and iOS apps.">
+<meta property="og:url" content="https://ameerkhoury.github.io/Portfolio/">
+<meta property="og:image" content="https://ameerkhoury.github.io/Portfolio/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='16' rx='12.5' ry='10' transform='rotate(-14 16 16)' fill='none' stroke='%23cf1f2e' stroke-width='4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap">
 <style>
-:root{color-scheme:dark;--bg:#000;--panel:#0d0d0d;--line:#222;--text:#eeeeea;--muted:#9a9a94;--accent:#7cc4ff;--ok:#8fe3b0;
---display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;--body:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-*,*::before,*::after{box-sizing:inherit}
-body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var(--body)}
-a{color:inherit}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
-header.nav{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 0}
-.nav .logo{font:700 1.1rem var(--display);text-decoration:none}
-.nav nav{display:flex;gap:1.4rem;font-size:.95rem}
-.nav nav a{color:var(--muted);text-decoration:none}
-.nav nav a:hover{color:var(--text)}
-.hero{display:block;max-width:48rem;padding:5rem 0 6rem}
-h1{font:800 clamp(2.8rem,7vw,5.2rem)/.98 var(--display);letter-spacing:-.03em;margin:0 0 1.4rem}
-.role{font:500 1.25rem var(--display);color:var(--accent);margin:0 0 1.2rem}
-.lead{color:var(--muted);max-width:34rem;margin:0 0 2rem}
-.btns{display:flex;flex-wrap:wrap;gap:.8rem}
-.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:.5rem;border:1px solid var(--line);text-decoration:none;font-weight:500}
-.btn.main{background:var(--text);color:#000;border-color:var(--text)}
-.btn:hover{border-color:var(--accent)}
+:root{color-scheme:light;--ink:#17181c;--soft:#5a5d66;--line:#d5d7dc;--pen:#cf1f2e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:1.125rem/1.6 "Atkinson Hyperlegible Next",Verdana,sans-serif}
+.page{max-width:66rem;margin:0 auto;padding:0 1.25rem}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{color:var(--pen)}
+:focus-visible{outline:3px solid var(--pen);outline-offset:3px}
+p,ul,dl,h1,h2,h3{margin:0}
+.top{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;padding:1.5rem 0}
+.top a{padding:.3rem 0}
+.top a:first-child{margin-right:auto;font-weight:700;text-decoration:none}
+.intro{padding:3.5rem 0 0}
+h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.15;letter-spacing:-.015em;max-width:20ch}
+.intro p{max-width:38rem;margin-top:1.2rem}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.6rem;margin-top:1.6rem}
+.button{background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:4px;text-decoration:none;font-weight:700}
+.button:hover{background:var(--pen);color:#fff}
+.find{margin:4.5rem 0 0}
+.total{font-size:clamp(1.2rem,7.3vw,5.3rem);line-height:1;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.wrong{position:relative;display:inline-block}
+.wrong svg{position:absolute;left:-3%;top:-38%;width:106%;height:172%;overflow:visible;fill:none;stroke:var(--pen);stroke-width:4;stroke-linecap:round}
+.wrong path{vector-effect:non-scaling-stroke}
+figcaption{max-width:38rem;margin-top:2.6rem;color:var(--soft)}
+section{padding-top:6rem}
+h2{font-size:clamp(1.5rem,3vw,2rem);line-height:1.2;letter-spacing:-.01em}
+section>p{max-width:42rem;margin-top:1rem}
+.when{color:var(--soft)}
+table{width:100%;border-collapse:collapse;margin-top:2rem}
+th,td{text-align:left;vertical-align:top;padding:.8rem 1.5rem .8rem 0;border-bottom:1px solid var(--line)}
+thead th{color:var(--soft);font-weight:400;border-color:var(--ink)}
+tbody th{width:34%}
+th:last-child,td:last-child{padding-right:0;width:6rem}
+.more{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;margin-top:1.6rem}
+.did{max-width:42rem;margin-top:1.2rem;padding-left:1.2rem}
+.did li{margin-bottom:.6rem}
+dl{display:grid;grid-template-columns:13rem 1fr;gap:1rem 2rem;margin-top:1.5rem}
+dt{font-weight:700}
+dd{margin:0;max-width:42rem}
+.mail{font-size:clamp(1.2rem,3.4vw,2rem);font-weight:700}
+footer{margin-top:6rem;padding:1.5rem 0 3rem;border-top:1px solid var(--line);color:var(--soft)}
+@media (max-width:640px){
+.intro{padding-top:2rem}.find{margin-top:3.5rem}section{padding-top:4.5rem}
+.wrong svg{stroke-width:3}
+.top a:first-child{width:100%}
+dl{grid-template-columns:1fr;gap:.2rem}dd{margin-bottom:1rem}
+thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+table,tbody,tr,tbody th,td{display:block;width:auto}
+tr{padding:1rem 0;border-bottom:1px solid var(--line)}
+tbody th,td,td:last-child{border:0;padding:0;width:auto}
+td::before{content:attr(data-label) ": ";color:var(--soft)}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-section{padding:4rem 0;border-top:1px solid var(--line)}
-h2.title{font:700 clamp(1.8rem,4vw,2.5rem)/1.1 var(--display);letter-spacing:-.02em;margin:0 0 2.2rem}
-.job{display:grid;grid-template-columns:12rem 1fr;gap:2rem;margin-bottom:3rem}
-.job .when{color:var(--muted);font-size:.95rem}
-.job h3{font:700 1.4rem var(--display);margin:0 0 .2rem}
-.job .org{color:var(--accent);margin:0 0 1rem}
-.job ul{margin:0;padding-left:1.1rem;color:#cfcfc9}
-.job li{margin-bottom:.45rem}
-.proj{background:var(--panel);border:1px solid var(--line);border-radius:.75rem;padding:clamp(1.4rem,4vw,2.4rem)}
-.proj h3{font:700 clamp(1.4rem,3vw,1.8rem)/1.2 var(--display);margin:0 0 .6rem}
-.proj>p{margin:0 0 1.6rem;color:var(--muted);max-width:44rem}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin:0 0 2rem;padding:0;list-style:none}
-.facts strong{display:block;font:800 clamp(1.8rem,5vw,2.6rem)/1.1 var(--display)}
-.facts li{color:var(--muted);font-size:.95rem;line-height:1.45}
-.facts strong{color:var(--text)}
-.proj h4{font:500 .95rem var(--body);color:var(--muted);margin:0 0 .4rem}
-.bugs{list-style:none;margin:0 0 2rem;padding:0}
-.bugs li{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-top:1px solid var(--line)}
-.bugs span{color:var(--muted);white-space:nowrap;font-size:.95rem}
-.how{margin:.6rem 0 2rem;padding-left:1.1rem;color:#cfcfc9}
-.how li{margin-bottom:.45rem}
-.proj .tags{margin-bottom:2rem}
-.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;list-style:none}
-.tags li{border:1px solid var(--line);border-radius:2rem;padding:.25rem .85rem;font-size:.9rem;color:#d6d6d0}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr));gap:2rem 2.5rem}
-.skills h3{font:700 1.1rem var(--display);margin:0 0 .8rem}
-.edu p{margin:.2rem 0;color:var(--muted)}
-.edu strong{font:700 1.3rem var(--display);color:var(--text)}
-.contact{padding-bottom:5rem}
-.contact .big{font:800 clamp(1.2rem,6vw,3.2rem)/1.1 var(--display);letter-spacing:-.02em;overflow-wrap:anywhere;text-decoration:none}
-.contact .big:hover{color:var(--accent)}
-.links{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1.6rem;color:var(--muted)}
-footer{padding:1.5rem 0 2.5rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-@media (max-width:800px){.hero{grid-template-columns:1fr;padding-top:2rem;gap:2.5rem}.job{grid-template-columns:1fr;gap:.4rem}.nav nav{gap:1rem}}
-@media (max-width:480px){header.nav{flex-direction:column;align-items:flex-start;gap:.6rem}.facts{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header class="nav">
-  <a class="logo" href="#top">Ameer Al-Khoury</a>
-  <nav aria-label="Sections"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="page">
+<header class="top">
+  <a href="#top">Ameer Al-Khoury</a>
+  <a href="#project">Project</a>
+  <a href="#experience">Experience</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
 </header>
 
 <main id="top">
-<div class="hero">
-  <div>
-    <h1>Software that works the way it should.</h1>
-    <p class="role">Ameer Al-Khoury, Quality Assurance Engineer</p>
-    <p class="lead">I test web, Android and iOS applications: manual testing, API testing, and test automation with Postman, Swagger, SuperTest, Playwright, TypeScript and GitHub Actions. I focus on reliable test coverage and tracking defects to verified fixes. Based in Amman, Jordan.</p>
-    <div class="btns"><a class="btn main" href="mailto:ameermkhoury@gmail.com">Email me</a><a class="btn" href="#projects">See my work</a><a class="btn" href="Ameer-Al-Khoury-CV.pdf" download>Download CV</a></div>
-  </div>
+<div class="intro">
+  <h1>I’m Ameer, a QA engineer in Amman, Jordan.</h1>
+  <p>I test web, Android and iOS apps, by hand and with automated tests. I spent the past year at QuiqFlow, testing its operations platform and following bugs until they were fixed. I’m looking for a QA job, and I take freelance testing work too.</p>
+  <div class="actions"><a class="button" href="mailto:ameermkhoury@gmail.com">Email me</a><a href="Ameer-Al-Khoury-CV.pdf" download>Download my CV</a></div>
+  <figure class="find">
+    <div class="total">$59.98<span class="wrong">0000000000004<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M70 7C40 0 6 14 2 46c-4 34 30 48 58 46 27-2 42-22 39-47C96 18 66 4 34 11"/></svg></span></div>
+    <figcaption>A real total from the checkout of Sauce Demo, a practice shop for testers. Put a $9.99 bike light and a $49.99 jacket in the cart and it forgets to round. It’s the first bug in my report on the shop.</figcaption>
+  </figure>
 </div>
 
-<section id="projects">
-  <h2 class="title">Projects</h2>
-  <article class="proj">
-    <h3>Sauce Demo End-to-End Test Suite</h3>
-    <p>A cross-browser end-to-end test suite for the Sauce Demo web store, covering login, session handling, product catalog, cart, checkout with PDF receipt validation, navigation, dynamic loading, iframes, and shadow DOM across Chromium, Firefox, WebKit, and mobile viewports.</p>
-    <ul class="facts">
-      <li><strong>105</strong>documented test cases</li>
-      <li><strong>14</strong>bugs reported in the shop itself</li>
-      <li><strong>20</strong>more reported in its test accounts</li>
-    </ul>
-    <h4>Some of the bugs in the shop</h4>
-    <ul class="bugs">
-      <li>An empty cart can be ordered<span>High</span></li>
-      <li>A customer sees the previous customer’s cart<span>High</span></li>
-      <li>Checkout accepts a name of only spaces<span>Medium</span></li>
-    </ul>
-    <h4>How it is built</h4>
-    <ul class="how">
-      <li>Page Object Model, reusable fixtures, isolated browser contexts, scoped locators, and retry-based assertions without fixed waits to prevent flaky runs.</li>
-      <li>GitHub Actions CI for formatting, TypeScript checks, ESLint linting, and HTML report artifacts.</li>
-      <li>Suite reliability verified against 46 fault-injection cases.</li>
-    </ul>
-    <ul class="tags"><li>Playwright</li><li>TypeScript</li><li>GitHub Actions</li></ul>
-    <div class="btns"><a class="btn main" href="https://github.com/AmeerKhoury/saucedemo-playwright-tests">View the code</a><a class="btn" href="https://github.com/AmeerKhoury/saucedemo-playwright-tests/blob/main/BUGS.md">Bug reports</a><a class="btn" href="https://github.com/AmeerKhoury/saucedemo-playwright-tests/blob/main/docs/test-plan.md">Test plan</a></div>
-  </article>
+<section id="project">
+  <h2>Testing Sauce Demo</h2>
+  <p>I wrote an end-to-end test suite for the shop in Playwright and TypeScript. It goes from login to the PDF receipt, in Chromium, Firefox and WebKit, with the key tests repeated on a phone-sized screen. There are 105 test cases. They turned up 14 bugs in the shop itself, and document 20 more that its makers planted in the test accounts.</p>
+  <table>
+    <thead><tr><th scope="col">What I did</th><th scope="col">What happened</th><th scope="col">Severity</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Checked out with an empty cart</th><td data-label="What happened">The shop confirmed a $0.00 order and thanked me for it.</td><td data-label="Severity">High</td></tr>
+      <tr><th scope="row">Logged out, then logged in as someone else</th><td data-label="What happened">The second customer got the first one’s cart.</td><td data-label="Severity">High</td></tr>
+      <tr><th scope="row">Typed a single space as my name and address</th><td data-label="What happened">The order went through with no name or address.</td><td data-label="Severity">Medium</td></tr>
+    </tbody>
+  </table>
+  <p>To check that the tests themselves can be trusted, I ran them against a copy of the shop broken in 46 different ways. The code uses page objects and shared fixtures, and has no fixed waits. GitHub Actions checks formatting, linting and types, then runs the suite on every push.</p>
+  <div class="more"><a href="https://github.com/AmeerKhoury/saucedemo-playwright-tests">Code on GitHub</a><a href="https://github.com/AmeerKhoury/saucedemo-playwright-tests/blob/main/BUGS.md">All 34 bug reports</a><a href="https://github.com/AmeerKhoury/saucedemo-playwright-tests/blob/main/docs/test-plan.md">Test plan</a></div>
 </section>
 
 <section id="experience">
-  <h2 class="title">Experience</h2>
-  <article class="job">
-    <div class="when">Sep 2025 – Sep 2026</div>
-    <div>
-      <h3>Quality Assurance Engineer</h3>
-      <p class="org">QuiqFlow Company</p>
-      <ul>
-        <li>Designed and executed manual test cases, test scenarios, test plans, and regression suites across web, Android, and iOS applications for an enterprise operations platform.</li>
-        <li>Automated login, authentication, and authorization API tests using SuperTest and validated REST endpoints with Postman.</li>
-        <li>Identified, reported, and tracked functional, UI, authentication, error-handling, and business-requirement defects to verified fixes with developers in Jira.</li>
-        <li>Collaborated with cross-functional developers in Agile/Scrum teams to maintain software quality across the release lifecycle.</li>
-      </ul>
-    </div>
-  </article>
+  <h2>QA engineer at QuiqFlow</h2>
+  <p class="when">September 2025 to September 2026</p>
+  <ul class="did">
+    <li>Wrote and ran manual test cases, test scenarios, test plans and regression suites on web, Android and iOS.</li>
+    <li>Reported defects in features, UI, authentication, error handling and business rules, and followed them in Jira with the developers until the fixes were verified.</li>
+    <li>Automated the API tests for login, authentication and authorization in SuperTest, and checked REST endpoints in Postman.</li>
+    <li>Worked in an Agile/Scrum team with developers from different areas, through the whole release cycle.</li>
+  </ul>
 </section>
 
 <section id="skills">
-  <h2 class="title">Skills</h2>
-  <div class="skills">
-    <div><h3>QA &amp; Testing</h3><ul class="tags"><li>Manual Testing</li><li>Automation Testing</li><li>Functional Testing</li><li>API Testing</li><li>Web Testing</li><li>Mobile Testing (Android &amp; iOS)</li><li>UI Testing</li><li>Regression Testing</li><li>Smoke Testing</li><li>Test Case Design</li><li>Test Plan Creation</li><li>Bug Reporting</li></ul></div>
-    <div><h3>Testing &amp; QA Tools</h3><ul class="tags"><li>Playwright</li><li>SuperTest</li><li>Postman</li><li>Swagger</li><li>Jira</li><li>GitHub Actions</li><li>ESLint</li></ul></div>
-    <div><h3>Programming &amp; Dev Tools</h3><ul class="tags"><li>TypeScript</li><li>JavaScript</li><li>Java</li><li>C++</li><li>Dart (Flutter)</li><li>HTML</li><li>CSS</li><li>Docker</li><li>Git</li><li>GitHub</li><li>VS Code</li><li>Visual Studio</li><li>Android Studio</li><li>Slack</li></ul></div>
-    <div><h3>Methodologies</h3><ul class="tags"><li>Agile</li><li>Scrum</li><li>Object-Oriented Programming (OOP)</li><li>Software Design Principles</li><li>Page Object Model (POM)</li></ul></div>
-  </div>
+  <h2>Skills</h2>
+  <dl>
+    <dt>Testing</dt><dd>Manual, automation, functional, API, web, mobile (Android and iOS), UI, regression and smoke testing. Test case design, test plans, bug reporting.</dd>
+    <dt>Testing tools</dt><dd>Playwright, SuperTest, Postman, Swagger, Jira, GitHub Actions, ESLint</dd>
+    <dt>Programming</dt><dd>TypeScript, JavaScript, Java, C++, Dart (Flutter), HTML, CSS</dd>
+    <dt>Other tools</dt><dd>Docker, Git, GitHub, VS Code, Visual Studio, Android Studio, Slack</dd>
+    <dt>Methods</dt><dd>Agile, Scrum, object-oriented programming, software design principles, Page Object Model</dd>
+    <dt>Languages</dt><dd>Arabic and English</dd>
+    <dt>Education</dt><dd>B.Sc. in Computer Science, Al-Balqa Applied University, Irbid, 2021 to 2025</dd>
+  </dl>
 </section>
 
-<section id="education" class="edu">
-  <h2 class="title">Education</h2>
-  <strong>B.Sc. in Computer Science</strong>
-  <p>Al-Balqa Applied University, Irbid, Jordan</p>
-  <p>2021 – 2025</p>
-  <p>Languages: Arabic, English</p>
-</section>
-
-<section id="contact" class="contact">
-  <h2 class="title">Let’s work together</h2>
-  <p class="lead">I’m open to QA roles and freelance testing projects.</p>
-  <a class="big" href="mailto:ameermkhoury@gmail.com">ameermkhoury@gmail.com</a>
-  <div class="links"><a href="https://www.linkedin.com/in/ameerkhoury/">LinkedIn</a><a href="https://github.com/AmeerKhoury">GitHub</a><a href="tel:+962777345550">+962 777 345 550</a><span>Amman, Jordan</span></div>
+<section id="contact">
+  <h2>Contact</h2>
+  <p><a class="mail" href="mailto:ameermkhoury@gmail.com">ameermkhoury@gmail.com</a></p>
+  <div class="more"><a href="tel:+962777345550">+962 777 345 550</a><a href="https://www.linkedin.com/in/ameerkhoury/">LinkedIn</a><a href="https://github.com/AmeerKhoury">GitHub</a></div>
 </section>
 </main>
 
-<footer>© Ameer Al-Khoury</footer>
+<footer>Ameer Al-Khoury, Amman</footer>
 </div>
 </body>
 </html>
